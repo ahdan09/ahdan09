@@ -49,8 +49,6 @@ public class Myself {
 
 <div data-importer="techs">
   <!-- Languages -->
-  <img src="https://skillicons.dev/icons?i=java" height="40" alt="java logo" />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=php" height="40" alt="php logo" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo" />
@@ -73,8 +71,6 @@ public class Myself {
   <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=laravel" height="40" alt="laravel logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo" />
   <img width="12" />
   <!-- Database & Tools -->
   <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo" />
