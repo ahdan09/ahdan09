@@ -66,21 +66,6 @@ public class Myself {
 
 <div align="center">
 
-# 📊 GitHub Stats  
-</div>
-
-<br>
-
-<div align="center">
-
-  <img src="https://nirzak-streak-stats.vercel.app/?user=ahdan09&theme=shadow_red&hide_border=true" /><br/>
-
-</div>
-
-<br><br>
-
-<div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahdan09/ahdan09/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahdan09/ahdan09/output/pacman-contribution-graph.svg">
