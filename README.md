@@ -1,4 +1,4 @@
-## Hi there, I'm Ahdan Abde Rifai 👋
+## Hi there, I'm Ahdan Abde Rifai 
 
 ```java
 public class Myself {
@@ -21,21 +21,31 @@ public class Myself {
 }
 ```
 
----
+<br>
 
 <div align="center">
 
 ### Connect
 
+---
+
 <div data-importer="socials">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="55" height="35" alt="linkedin logo" />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="55" height="35" alt="gmail logo" />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="55" height="35" alt="instagram logo" />
+  <a href="https://www.linkedin.com/in/ahdanrf/" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="55" height="35" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ahdan.abde@gmail.com">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="55" height="35" alt="Gmail" />
+  </a>
+  <a href="https://www.instagram.com/ahdanrf?gwpx=MTZmZGo5aXkzc3F0Yg==" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="55" height="35" alt="Instagram" />
+  </a>
 </div>
 
 <br>
 
 ### Tech Stack
+
+---
 
 <div data-importer="techs">
   <!-- Languages -->
@@ -71,16 +81,14 @@ public class Myself {
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo" />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=figma" height="40" alt="figma logo" />
 </div>
 
-</div>
+<br>
 
-<br><br>
+### GitHub Stats
 
-<div align="center">
+---
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahdan09/ahdan09/output/pacman-contribution-graph-dark.svg">
@@ -89,4 +97,3 @@ public class Myself {
 </picture>
 
 </div>
-
